@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Notebook 匯出的資料（重新執行即可產生）
+evolutions.csv
+chains.csv
+
+# 資料集請從 Kaggle 下載（見 README），不放進 repo
+Pokemon.csv
+pokemon data.zip

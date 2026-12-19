@@ -1,0 +1,15 @@
+# 寶可夢進化分析的執行環境
+# 建立：conda env create -f environment.yml
+# 註冊 Jupyter kernel：conda run -n pokemon python -m ipykernel install --user --name pokemon --display-name "Python (pokemon)"
+name: pokemon
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas=2
+  - plotly          # 互動式圖表
+  - ipywidgets      # 互動探索的下拉選單
+  - ipykernel
+  - jupyterlab
+  - nbconvert       # 匯出 HTML 報告
